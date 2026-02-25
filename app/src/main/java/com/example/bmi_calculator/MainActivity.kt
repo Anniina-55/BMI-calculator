@@ -11,7 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.bmi_calculator.ui.screens.MainScreen
-import com.example.bmi_calculator.ui.theme.BMCalculatorTheme
+import com.example.bmi_calculator.ui.theme.BMICalculatorTheme
 import com.example.bmi_calculator.viewModel.BMIViewModel
 
 
@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
 
-            BMCalculatorTheme {
+            BMICalculatorTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 
                     MainScreen(
@@ -37,7 +37,7 @@ class MainActivity : ComponentActivity() {
 @Preview(showBackground = true)
 @Composable
 fun MainScreenPreview() {
-    BMCalculatorTheme {
+    BMICalculatorTheme {
         MainScreen(modifier = Modifier, viewModel = BMIViewModel(),)
     }
 }
