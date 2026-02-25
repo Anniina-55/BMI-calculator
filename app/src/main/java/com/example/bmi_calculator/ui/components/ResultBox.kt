@@ -33,7 +33,7 @@ fun ResultBox(
     )
     {
         Text(
-            text = stringResource(R.string.bmi_result, "%.2f".format(bmi)),
+            text = stringResource(R.string.bmi_result, bmi),
             color = MaterialTheme.colorScheme.onBackground
         )
         Text(
