@@ -95,16 +95,15 @@ fun MainScreen (viewModel: BMIViewModel, modifier: Modifier = Modifier ) {
             Text(
                 text = viewModel.bmiText,
                 color = MaterialTheme.colorScheme.error,
-                modifier = modifier.padding(top = 16.dp)
             )
         }
 
-        Spacer(modifier = modifier.height(20.dp))
         // info text about bmi not telling whole truth about anyone's health
         Text(
             text = stringResource(R.string.note),
-            modifier = modifier
-                .fillMaxWidth(),
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(vertical = 18.dp),
             color = MaterialTheme.colorScheme.primary,
             style = MaterialTheme.typography.bodyMedium,
             textAlign = TextAlign.Center
