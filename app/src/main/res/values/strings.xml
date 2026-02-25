@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">BMI-calculator</string>
+    <string name="enter_height">Enter your height</string>
+    <string name="height_placeholder">Cm</string>
+    <string name="enter_weight">Enter your weight</string>
+    <string name="weight_placeholder">Kg</string>
+    <string name="button_label">Calculate your BMI</string>
+    <string name="bmi_result">Your BMI is %s</string>
+    <string name="note">Note:\nBMI is only general indicator and doesn\'t distinguish between body fat and muscle mass</string>
 </resources>
